@@ -1,1 +1,0 @@
-# HarvardX-TinyML1-Fundamentals-of-TinyML
